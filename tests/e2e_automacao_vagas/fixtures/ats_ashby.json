@@ -1,0 +1,22 @@
+{
+  "jobs": [
+    {
+      "id": "ashby-3001",
+      "title": "Senior Java Backend Engineer",
+      "jobUrl": "__BASE_URL__/jobs/active/ashby-3001",
+      "location": "Remote - Brazil",
+      "employmentType": "FullTime",
+      "publishedAt": "2026-12-13T12:00:00Z",
+      "descriptionPlain": "Java 21, Spring Boot, PostgreSQL, Redis, Docker e testes automatizados. Vaga remota para o Brasil."
+    },
+    {
+      "id": "ashby-3002",
+      "title": "Java Engineer Gone",
+      "jobUrl": "__BASE_URL__/jobs/expired/410/ashby-3002",
+      "location": "Remote - Brazil",
+      "employmentType": "FullTime",
+      "publishedAt": "2026-12-13T12:00:00Z",
+      "descriptionPlain": "Java Spring Boot com URL retornando HTTP 410 Gone."
+    }
+  ]
+}

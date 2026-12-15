@@ -1,0 +1,8 @@
+Candidato Sintetico Backend Java
+Salvador, BA | Brasil
+
+Experiencia Tecnica
+- Java: 5 anos
+- Spring Boot: 4 anos
+- EC2, S3 e Lambda: 2 anos
+- PostgreSQL: 4 anos

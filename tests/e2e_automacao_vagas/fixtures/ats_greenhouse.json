@@ -1,0 +1,36 @@
+{
+  "jobs": [
+    {
+      "id": 1001,
+      "title": "Desenvolvedor Backend Java Senior",
+      "absolute_url": "__BASE_URL__/jobs/active/gh-1001",
+      "location": {"name": "Salvador, BA - Remoto (Brasil)"},
+      "updated_at": "2026-12-14T10:00:00Z",
+      "content": "<p>Vaga CLT para atuar com Java 21, Spring Boot, PostgreSQL, Docker, Kafka e microsservicos REST.</p>"
+    },
+    {
+      "id": 1002,
+      "title": "Backend Java Developer (Expirada)",
+      "absolute_url": "__BASE_URL__/jobs/expired/404/gh-1002",
+      "location": {"name": "Brasil Remoto"},
+      "updated_at": "2026-12-14T10:00:00Z",
+      "content": "<p>Vaga CLT Java Spring Boot que retorna 404 na checagem de liveness.</p>"
+    },
+    {
+      "id": 1003,
+      "title": "Frontend React Developer",
+      "absolute_url": "__BASE_URL__/jobs/active/gh-1003",
+      "location": {"name": "Sao Paulo, SP"},
+      "updated_at": "2026-12-14T10:00:00Z",
+      "content": "<p>React, TypeScript e CSS apenas.</p>"
+    },
+    {
+      "id": 1004,
+      "title": "Desenvolvedor Java Antigo",
+      "absolute_url": "__BASE_URL__/jobs/active/gh-1004",
+      "location": {"name": "Brasil Remoto"},
+      "updated_at": "2026-11-01T10:00:00Z",
+      "content": "<p>Vaga CLT Java Spring Boot publicada ha mais de 14 dias.</p>"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "data": [
+    {
+      "id": 5001,
+      "companyId": 88,
+      "careerPageName": "Pagamentos Bahia",
+      "name": "Desenvolvedor Backend Java Spring Boot",
+      "description": "Experiencia com Java 17+, Spring Boot, PostgreSQL, Docker e Git. Contratacao CLT.",
+      "type": "vacancy_type_effective",
+      "publishedDate": "2026-12-14T09:00:00.000Z",
+      "isRemoteWork": true,
+      "workplaceType": "remote",
+      "city": "Salvador",
+      "state": "BA",
+      "country": "Brasil",
+      "jobUrl": "__BASE_URL__/jobs/active/gupy-5001"
+    },
+    {
+      "id": 5002,
+      "companyId": 89,
+      "careerPageName": "Empresa Bloqueada SA",
+      "name": "Desenvolvedor Java Senior",
+      "description": "Java Spring Boot CLT.",
+      "type": "vacancy_type_effective",
+      "publishedDate": "2026-12-14T09:00:00.000Z",
+      "isRemoteWork": true,
+      "workplaceType": "remote",
+      "city": "Sao Paulo",
+      "state": "SP",
+      "country": "Brasil",
+      "jobUrl": "__BASE_URL__/jobs/active/gupy-5002"
+    }
+  ]
+}

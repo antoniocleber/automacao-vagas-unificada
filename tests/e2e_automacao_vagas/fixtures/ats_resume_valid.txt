@@ -1,0 +1,18 @@
+NOME CANDIDATO SINTETICO
+Desenvolvedor Backend Java | Salvador, BA, Brasil
+contato@example.invalid | github.com/exemplo-sintetico
+
+RESUMO
+Desenvolvedor Backend Java com experiencia em Spring Boot, APIs REST, PostgreSQL, Docker e testes automatizados.
+
+EXPERIENCIA PROFISSIONAL
+Empresa Exemplo LTDA (2021 - 2026)
+- Desenvolvimento de servicos REST em Java 17 e Spring Boot.
+- Modelagem e otimizacao de consultas em PostgreSQL.
+- Testes automatizados com JUnit 5 e Mockito.
+
+HABILIDADES TECNICAS
+Java, Spring Boot, Spring Security, JPA, Hibernate, PostgreSQL, Docker, Git, JUnit, Kafka.
+
+FORMACAO
+Bacharelado em Sistemas de Informacao

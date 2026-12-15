@@ -1,0 +1,11 @@
+{
+  "id": "eval-101",
+  "title": "Desenvolvedor Backend Java Spring Boot Pleno/Senior",
+  "company": "Acme Brasil",
+  "location": "Salvador, BA (Remoto)",
+  "contract": "CLT",
+  "glassdoor": 4.2,
+  "age_days": 2,
+  "url": "https://example.invalid/jobs/eval-101",
+  "description": "Buscamos pessoa desenvolvedora backend com solida experiencia em Java 17/21, Spring Boot, Spring Security, JPA/Hibernate, APIs REST, PostgreSQL, Docker, Git, JUnit 5, Mockito e mensageria Kafka/RabbitMQ. Modelo remoto para o Brasil em regime CLT."
+}

@@ -1,0 +1,24 @@
+[
+  {
+    "id": "lever-2001",
+    "text": "Engenheiro Backend Java Spring Boot",
+    "hostedUrl": "__BASE_URL__/jobs/active/lever-2001",
+    "categories": {
+      "location": "Brasil (Remoto)",
+      "commitment": "CLT"
+    },
+    "createdAt": 1797206400000,
+    "descriptionPlain": "Desenvolvimento backend em Java 17+, Spring Boot, JPA/Hibernate, PostgreSQL e mensageria RabbitMQ. Contratacao CLT."
+  },
+  {
+    "id": "lever-2002",
+    "text": "Engenheiro Java Rate Limited",
+    "hostedUrl": "__BASE_URL__/jobs/ratelimit/lever-2002",
+    "categories": {
+      "location": "Brasil (Remoto)",
+      "commitment": "CLT"
+    },
+    "createdAt": 1797206400000,
+    "descriptionPlain": "Java Spring Boot com endpoint retornando HTTP 429."
+  }
+]

@@ -1,0 +1,5 @@
+Candidato Sintetico Backend Java
+Salvador, BA | Brasil
+
+Experiencia Profissional
+- Desenvolvedor Backend Java (2018-2026): atuacao com Java e Spring Boot em APIs REST e PostgreSQL.

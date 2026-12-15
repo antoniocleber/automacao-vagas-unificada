@@ -1,0 +1,49 @@
+# Sistema Operacional
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Python / Ferramentas locais
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Obsidian / Editores (preferências locais)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+.vscode/
+
+# Arquivos temporários e handoffs efêmeros entre sessões
+*.tmp
+*.bak
+~$*
+.handoffs/
+
+# Automação de vagas: dados locais, runtime, segredos e testes
+data/
+.automacao_vagas/
+*.lock
+seen_jobs.json
+job_search_tracker.csv
+company_watchlist.json
+radar_candidates.json
+daily.jsonl
+crm_events.json
+documents/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials*.json
+token*.json
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Opcional: descomente abaixo se quiser manter vídeos/áudios pesados fora do Git
+# raw/video/*.mp4
+# raw/video/*.mov
+# raw/audio/*.wav

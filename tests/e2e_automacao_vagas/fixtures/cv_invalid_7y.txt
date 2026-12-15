@@ -1,0 +1,10 @@
+Candidato Sintetico Backend Java
+Salvador, BA | Brasil
+
+Resumo Profissional
+Desenvolvedor Backend com 7 anos de experiencia em Java e Spring Boot.
+
+Experiencia Tecnica
+- Java: 7 anos
+- Spring Boot: 5 anos
+- PostgreSQL: 4 anos

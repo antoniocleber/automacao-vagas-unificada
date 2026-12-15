@@ -1,0 +1,11 @@
+{
+  "id": "eval-102",
+  "title": "Pessoa Desenvolvedora Java",
+  "company": "BetaPay",
+  "location": "Brasil (Hibrido)",
+  "contract": "CLT",
+  "glassdoor": 3.4,
+  "age_days": 7,
+  "url": "https://example.invalid/jobs/eval-102",
+  "description": "Desenvolvimento de servicos em Java e Spring Boot com banco relacional SQL. Conhecimentos desejaveis em mensageria e Docker."
+}

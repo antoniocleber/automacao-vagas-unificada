@@ -1,0 +1,15 @@
+Candidato Sintetico Backend Java
+Salvador, BA | Brasil
+
+Resumo Profissional
+Desenvolvedor Backend com 6 anos de experiencia em Java e 5 anos em Spring Boot, construindo APIs REST, microsservicos e integracoes com PostgreSQL e Docker.
+
+Experiencia Tecnica
+- Java: 6 anos
+- Spring Boot: 5 anos
+- PostgreSQL e SQL: 5 anos
+- Docker e Git: 4 anos
+- Testes unitarios e integracao com JUnit 5 e Mockito
+
+Observacoes
+Zero experiencia em AWS. Texto escrito em portugues do Brasil sem travessao.
